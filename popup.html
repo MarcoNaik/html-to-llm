@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HTML to LLM</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>HTML to LLM</h1>
+      <div class="actions">
+        <button id="extractBtn" title="Extract current tab">Extract</button>
+        <button id="copyBtn" title="Copy to clipboard">Copy</button>
+      </div>
+    </header>
+
+    <main>
+      <label for="output">Extracted text (Markdown):</label>
+      <textarea id="output" spellcheck="false" placeholder="Open a page and click Extract..."></textarea>
+      <div id="meta"></div>
+      <div id="error" class="error" hidden></div>
+    </main>
+
+    <footer>
+      <small>
+        Tip: The output includes the page title and URL.
+      </small>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

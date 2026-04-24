@@ -1,0 +1,19 @@
+{
+  "name": "HTML to LLM",
+  "description": "Extracts the current page and converts it into clean, readable text optimized for LLMs.",
+  "version": "0.1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_title": "HTML to LLM",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["clipboardWrite", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
